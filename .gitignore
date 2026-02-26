@@ -1,0 +1,15 @@
+# Системные файлы
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# Временные
+*.log
+temp/
+*.tmp
+
+# IDE
+.vscode/
+.idea/
